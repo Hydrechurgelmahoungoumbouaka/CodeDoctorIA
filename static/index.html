@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeDoctor IA | Revisor Universal de Código</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">🩺 CodeDoctor <span>AI</span></div>
+        <nav>
+            <a href="#editor">Analisador</a>
+            <a href="#historico">Histórico JSON</a>
+            <button id="btnEncerrarSessao" class="btn-secondary" type="button">Encerrar Sessão</button>
+        </nav>
+    </header>
+
+    <main class="container" id="editor">
+        <section class="hero">
+            <h1>Analise código e gere testes em qualquer linguagem</h1>
+            <p>Cole seu código abaixo. A IA detecta a linguagem automaticamente, aponta bugs e gera testes unitários
+                prontos.</p>
+        </section>
+
+        <section class="workspace">
+            <!-- Painel Esquerdo: Entrada -->
+            <article class="card">
+                <div class="card-header">
+                    <h2>Seu Código</h2>
+                    <input type="text" id="linguagem" list="sugestoesLinguagens" placeholder="Detectar Automaticamente">
+                    <datalist id="sugestoesLinguagens">
+                        <option value="Detectar Automaticamente">
+                        <option value="C">
+                        <option value="C++">
+                        <option value="Python">
+                        <option value="Java">
+                        <option value="JavaScript">
+                        <option value="TypeScript">
+                        <option value="Rust">
+                        <option value="Go">
+                        <option value="PHP">
+                        <option value="C#">
+                        <!-- <option value="Kotlin"> -->
+                        <option value="SQL">
+                        <option value="Assembly">
+                    </datalist>
+                </div>
+
+                <textarea id="codigoInput" placeholder="Cole seu código em qualquer linguagem aqui..."></textarea>
+
+                <div class="acoes">
+                    <button id="btnAnalisar" class="btn-primary">Analisar com IA</button>
+                    <button id="btnLimpar" class="btn-secondary" type="button">Limpar</button>
+                </div>
+            </article>
+
+            <!-- Painel Direito: Resultado JSON -->
+            <article class="card" id="painelResultado">
+                <div class="card-header">
+                    <h2>Diagnóstico da IA</h2>
+                    <span id="notaBadge" class="badge">Aguardando...</span>
+                </div>
+
+                <div class="resultado-bloco">
+                    <h3>🐛 Bugs & Alertas</h3>
+                    <ul id="listaBugs">
+                        <li>Cole um código ao lado e clique em Analisar.</li>
+                    </ul>
+                </div>
+
+                <div class="resultado-bloco">
+                    <h3>🚀 Melhorias Sugeridas</h3>
+                    <ul id="listaMelhorias">
+                        <li>--</li>
+                    </ul>
+                </div>
+
+                <div class="resultado-bloco">
+                    <div class="header-teste">
+                        <h3>🧪 Testes Gerados</h3>
+                        <button id="btnCopiarTeste" class="btn-copy" type="button">Copiar</button>
+                    </div>
+                    <pre id="codigoTestes">// Os testes unitários aparecerão aqui</pre>
+                </div>
+            </article>
+        </section>
+
+        <section class="historico-section" id="historico">
+            <h2>Últimas Análises Salvas (<code>historico.json</code>)</h2>
+            <div id="listaHistorico" class="historico-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

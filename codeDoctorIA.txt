@@ -1,0 +1,35 @@
+# 🩺 CodeDoctor AI — Revisor Universal de Código & Gerador de Testes
+
+Plataforma Web Full Stack que utiliza Inteligência Artificial para analisar códigos em qualquer linguagem de programação (com detecção automática), identificar bugs, vulnerabilidades e falhas de memória, sugerir refatorações e gerar suítes de testes unitários prontas para uso.
+
+Tecnologias: Python • Flask • Google Gemini AI • HTML5 • CSS3 • JavaScript • JSON
+
+--------------------------------------------------------------------------------
+💡 VISÃO GERAL
+--------------------------------------------------------------------------------
+O CodeDoctor AI acelera o processo de revisão de código (Code Review) e apoia boas práticas de engenharia de software. Ao inserir qualquer algoritmo ou função na plataforma, o sistema identifica o idioma utilizado, avalia a qualidade estrutural, aponta riscos críticos e entrega casos de teste automatizados.
+
+--------------------------------------------------------------------------------
+✨ FUNCIONALIDADES PRINCIPAIS
+--------------------------------------------------------------------------------
+- Detecção Automática de Linguagem: Suporte universal para C, C++, Python, Java, JavaScript, TypeScript, Rust, Go, PHP, SQL, Assembly e outras linguagens.
+- Diagnóstico de Bugs e Segurança: Identificação de vazamentos de memória, riscos de estouro de buffer, falhas lógicas e tratamentos genéricos de exceções.
+- Sugestões de Melhorias: Recomendações de refatoração, legibilidade, performance e código limpo.
+- Gerador de Testes Unitários: Criação automática de suítes de teste na mesma linguagem analisada, com opção de cópia rápida.
+- Histórico Persistente em JSON: Armazenamento automático das análises recentes, exibidas em tempo real no painel da aplicação.
+- Modo Offline Resiliente: Capacidade de realizar análises estáticas básicas localmente quando não há conexão com a API de IA.
+
+--------------------------------------------------------------------------------
+🏗️ ARQUITETURA DO SISTEMA
+--------------------------------------------------------------------------------
+1. Interface Web (Front-End): Recebe o trecho de código do usuário e envia de forma assíncrona para o servidor.
+2. Servidor e Motor de IA (Back-End): Processa o código, atribui uma nota de qualidade, lista os problemas/melhorias e gera os testes unitários.
+3. Persistência de Dados (JSON): Salva o resumo do diagnóstico no histórico local e retorna os dados estruturados para atualização imediata da tela.
+
+--------------------------------------------------------------------------------
+🗺️ ROADMAP DE EVOLUÇÃO
+--------------------------------------------------------------------------------
+- Exportação de relatórios de diagnóstico em PDF e Markdown.
+- Destaque de sintaxe (Syntax Highlighting) em tempo real no editor.
+- Análise simultânea de múltiplos arquivos ou repositórios compactados.
+- Execução isolada dos testes gerados em ambiente seguro.
